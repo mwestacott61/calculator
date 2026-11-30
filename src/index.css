@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 450px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+#display {
+    width: 100%;
+    height: 50px;
+    font-size: 36px;
+    text-align: right;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+#display::placeholder {
+    text-align: center;
+}
+
+#display.calculator-display{
+    background-color: #f9f9f9;
+}
+
+
+#display.error-display{
+    background-color: #DC143C;
+}
+
+#buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 20px;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: #f1f1f1;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #e2e2e2;
+}
+
+button:active {
+    background-color: #ccc;
+}
+
+.left, .right {
+    background-color: #3CA1C3;
+    color: white;
+}
+
+.left:hover, .right:hover {
+    background-color: #3184A0;
+    color: white;
+}
+
+.backspace {
+    background-color: #000;
+    color: white;
+}
+
+.backspace:hover {
+    background-color: #36454F;
+}
+
+.clear {
+    background-color: #ff4d4d;
+    color: white;
+}
+
+.clear:hover {
+    background-color: #ff3333;
+}
+
+.allclear {
+    background-color: #DC143C;
+    color: white;
+}
+
+.allclear:hover {
+    background-color: #C61937;
+}
+
+.equals {
+    background-color: #4CAF50;
+    color: white;
+    grid-column: span 2;
+}
+
+.equals:hover {
+    background-color: #45a049;
+}
+
+.operator {
+    background-color: #f1f1f1;
+}
+
+.number {
+    background-color: #f9f9f9;
+}
+
+.answer {
+    background-color: #000080;
+    color: white
+}
+
+.answer:hover {
+    background-color: #0000A8;
+}
